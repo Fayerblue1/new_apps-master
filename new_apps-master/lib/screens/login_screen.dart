@@ -205,7 +205,7 @@ class _LoginScreenState extends State<LoginScreen> {
                   Text(
                     _isRegister
                         ? 'Daftar untuk menikmati seluruh fitur Kabar'
-                        : 'Masuk dengan akun Supabase Anda',
+                        : 'Masuk untuk membaca kabar terkini',
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontSize: 14,
